@@ -1,0 +1,249 @@
+/* Universal Selector - applies to all elements */
+*{
+  margin:0;                /* Removes default margin */
+  padding:0;               /* Removes default padding */
+  box-sizing:border-box;   /* Includes padding & border inside width */
+  font-family: 'Segoe UI', sans-serif; /* Sets default font */
+}
+
+/* ================= HEADER SECTION ================= */
+
+header{
+  display:flex;                 /* Makes header a flex container */
+  justify-content:space-between; /* Space between logo, nav & button */
+  align-items:center;           /* Vertically center items */
+  padding:20px 8%;              /* Top-Bottom:20px, Left-Right:8% */
+  background:#111;              /* Dark background */
+  color:white;                  /* White text */
+  position:sticky;              /* Makes header stick on scroll */
+  top:0;                        /* Stick to top */
+  z-index:1000;                 /* Keeps header above other elements */
+}
+
+/* Logo styling */
+.logo{
+  font-size:24px;               /* Increases font size */
+  font-weight:bold;             /* Makes text bold */
+}
+
+/* Highlighted span inside logo */
+.logo span{
+  color:#ff9800;                /* Orange color */
+}
+
+/* Navigation Links Container */
+.nav-links{
+  display:flex;                 /* Places links in a row */
+  list-style:none;              /* Removes bullet points */
+  gap:30px;                     /* Space between links */
+}
+
+/* Anchor tag styling */
+.nav-links a{
+  color:white;                  /* White color */
+  text-decoration:none;         /* Removes underline */
+  transition:0.3s;              /* Smooth hover transition */
+}
+
+/* Hover effect for nav links */
+.nav-links a:hover{
+  color:#ff9800;                /* Changes color on hover */
+}
+
+/* Order button in header */
+.order-btn{
+  padding:8px 18px;             /* Inner spacing */
+  border:none;                  /* Removes border */
+  background:#ff9800;           /* Orange background */
+  color:white;                  /* White text */
+  cursor:pointer;               /* Pointer on hover */
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero{
+  height:85vh;   /* 85% of viewport height */
+
+  /* Gradient overlay + background image */
+  background:
+  linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+  url("https://images.unsplash.com/photo-1550547660-d9450f859349")
+  center/cover;
+
+  display:flex;                /* Flexbox for centering */
+  align-items:center;          /* Vertical center */
+  justify-content:center;      /* Horizontal center */
+  text-align:center;           /* Center text */
+  color:white;                 /* White text */
+}
+
+/* Hero Heading */
+.hero h1{
+  font-size:55px;              /* Large heading */
+}
+
+/* Hero paragraph spacing */
+.hero p{
+  margin:20px 0;               /* Top & Bottom spacing */
+}
+
+/* Primary Button */
+.primary-btn{
+  padding:12px 25px;
+  border:none;
+  background:#ff9800;
+  color:white;
+  margin-right:10px;           /* Space between buttons */
+  cursor:pointer;
+}
+
+/* Secondary Button */
+.secondary-btn{
+  padding:12px 25px;
+  border:2px solid white;      /* White border */
+  background:transparent;      /* No background */
+  color:white;
+  cursor:pointer;
+}
+
+/* ================= MENU SECTION ================= */
+
+.menu{
+  padding:80px 8%;             /* Section spacing */
+  text-align:center;           /* Center heading */
+}
+
+/* Grid Layout for Burger Cards */
+.burger-grid{
+  margin-top:50px;
+  display:grid;                /* Enables CSS Grid */
+  grid-template-columns:
+  repeat(auto-fit, minmax(280px, 1fr));
+  /* Creates responsive columns */
+  /* Minimum 280px width */
+  /* Auto adjusts number of columns */
+  gap:30px;                    /* Space between grid items */
+}
+
+/* Individual Card */
+.card{
+  background:white;
+  border-radius:15px;          /* Rounded corners */
+  overflow:hidden;             /* Hides overflow content */
+  box-shadow:0 10px 25px rgba(0,0,0,0.1); /* Soft shadow */
+  position:relative;           /* Needed for absolute badge */
+  transition:0.3s;             /* Smooth hover animation */
+}
+
+/* Card Image */
+.card img{
+  width:100%;                  /* Full width */
+  height:220px;                /* Fixed height */
+  object-fit:cover;            /* Crop image properly */
+}
+
+/* Card content padding */
+.card-content{
+  padding:20px;
+}
+
+/* Price & Button row */
+.price-row{
+  display:flex;                /* Flexbox for alignment */
+  justify-content:space-between; /* Price left, button right */
+  align-items:center;
+  margin-top:15px;
+}
+
+/* Card Button */
+.card button{
+  padding:8px 15px;
+  border:none;
+  background:#ff9800;
+  color:white;
+  cursor:pointer;
+}
+
+/* Hover animation */
+.card:hover{
+  transform:translateY(-8px);  /* Moves card up */
+}
+
+/* Badge label (Popular) */
+.badge{
+  position:absolute;           /* Positioned inside card */
+  top:15px;
+  left:15px;
+  background:red;
+  color:white;
+  padding:5px 10px;
+  font-size:12px;
+  border-radius:20px;
+}
+
+/* ================= REVIEWS SECTION ================= */
+
+.reviews{
+  padding:80px 8%;
+  background:#f9f9f9;          /* Light background */
+  text-align:center;
+}
+
+/* Review cards container */
+.review-container{
+  display:flex;                /* Flexbox layout */
+  gap:30px;                    /* Space between cards */
+  justify-content:center;
+  flex-wrap:wrap;              /* Wrap on smaller screens */
+  margin-top:40px;
+}
+
+/* Individual Review Card */
+.review-card{
+  background:white;
+  padding:25px;
+  width:300px;
+  border-radius:15px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* ================= FOOTER SECTION ================= */
+
+footer{
+  background:#111;
+  color:white;
+  padding:60px 8% 20px;
+}
+
+/* Footer Grid Layout */
+.footer-container{
+  display:grid;
+  grid-template-columns:
+  repeat(auto-fit, minmax(220px, 1fr));
+  gap:40px;
+}
+
+/* Footer Heading */
+.footer-col h3{
+  margin-bottom:15px;
+  color:#ff9800;
+}
+
+/* Remove list bullets */
+.footer-col ul{
+  list-style:none;
+}
+
+/* List item spacing */
+.footer-col ul li{
+  margin-bottom:8px;
+  cursor:pointer;
+}
+
+/* Bottom copyright section */
+.footer-bottom{
+  text-align:center;
+  margin-top:40px;
+  border-top:1px solid #444;
+  padding-top:20px;
+}
